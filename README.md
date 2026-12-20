@@ -6,7 +6,7 @@ Ferramenta **gratuita e não oficial** para planejar a grade, acompanhar o hist�
 
 ## O que faz
 - Monta a grade semanal com as turmas de todos os cursos e avisa choque de horário.
-- Importa a sua Integralização Curricular (PDF) e mostra horas cumpridas, o que falta e o que está liberado ou bloqueado.
+- Importa a sua Integralização Curricular ou o Histórico Escolar com CR (PDF), e mostra o seu CR e mostra horas cumpridas, o que falta e o que está liberado ou bloqueado.
 - Botão "Estou cursando" para marcar o que você realmente está cursando no semestre.
 - Fluxograma interativo de pré-requisitos, com as optativas do seu curso (e, se quiser, de outros cursos).
 
